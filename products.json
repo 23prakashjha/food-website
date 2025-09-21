@@ -1,0 +1,49 @@
+[
+    {
+        "id": 1,
+        "name": "Chicken burger",
+        "price": "$20",
+        "image": "images5/burger.png"
+    },
+     {
+        "id": 2,
+        "name": "Chicken-roll",
+        "price": "$25",
+        "image": "images5/chicken-roll.png"
+    },
+    {
+        "id": 3,
+        "name": "Fried-chicken",
+        "price": "$18",
+        "image": "images5/fried-chicken.png"
+    },
+    {
+        "id": 5,
+        "name": "Lasagna",
+        "price": "$17",
+        "image": "images5/lasagna.png"
+    },
+    {
+        "id": 6,
+        "name": " Veggi Pizza",
+        "price": "$11",
+        "image": "images5/pizza.png"
+    },
+    {
+        "id": 7,
+        "name": "Sandwich",
+        "price": "$15",
+        "image": "images5/sandwich.png"
+    },{
+        "id": 8,
+        "name": "Spring-roll",
+        "price": "$12",
+        "image": "images5/spring-roll.png"
+    },
+    {
+        "id": 9,
+        "name": "Spaghetti",
+        "price": "$5",
+        "image": "images5/spaghetti.png"
+    }
+]
